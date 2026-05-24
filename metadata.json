@@ -1,0 +1,6 @@
+{
+  "name": "Olabisi's Space",
+  "description": "A refined, editorial personal portfolio and writing space featuring custom animations, blog articles, and interactive layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
